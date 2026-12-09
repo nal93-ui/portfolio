@@ -4,7 +4,7 @@ title: Statics Truss
 description: Class project with Trusses
 technologies:
 featured: false   # change to true to always show this project on your home page
-image: /assets/pdfs/statics-truss.pdf
+image: /assets/images/Portfolio_project.pdf
 ---
 
 
