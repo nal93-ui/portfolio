@@ -14,8 +14,11 @@ How I solved the problem is in the image.
 - Deflection Analysis
 - Material Analysis
 
-<object data="{{ '/assets/images/Portfolio-project.pdf' | relative_url }}" type="application/pdf" width="100%" height="800px">
-  <p><a href="{{ '/assets/images/Portfolio-project.pdf' | relative_url }}">Download the PDF</a></p>
-</object>
+{% assign folder = '/assets/images/' %}
+{% for i in (1..7) %}
+<img src="{{ folder | append: i | append: '.png' | relative_url }}"
+     alt="Statics truss solution, page {{ i }}"
+     style="width:100%; margin-bottom:1rem;">
+{% endfor %}
 
 
