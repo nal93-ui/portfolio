@@ -12,3 +12,6 @@ As part of a class project I created a statics truss to solve a bridge problem.
 
 
 How I solved the problem is in the pdf.
+- Truss analysis
+- Deflection Analysis
+- Material Analysis
