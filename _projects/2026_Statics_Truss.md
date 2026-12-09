@@ -4,7 +4,7 @@ title: Statics Truss
 description: Class project with Trusses
 technologies: 
 featured: false   # change to true to always show this project on your home page
-image: /assets/images/Portfolio_project.pdf
+image: /assets/images/Portfolio-project.pdf
 ---
 <object data="{{ '/assets/images/Portfolio-project.pdf' | relative_url }}" type="application/pdf" width="100%" height="800px">
   <p><a href="{{ '/assets/images/Portfolio-project.pdf' | relative_url }}">Download the PDF</a></p>
